@@ -2,7 +2,7 @@ export const de = {
   meta: {
     title: "Bilal Haider — Softwareentwickler",
     description:
-      "Softwareentwickler mit rund 3 Jahren Erfahrung. Standort Chemnitz. Offen für Stellen in Deutschland und der EU.",
+      "Softwareentwickler mit rund 3 Jahren Erfahrung. Standort Deutschland und Europa. Offen für Stellen in Deutschland und der EU.",
   },
   nav: {
     projects: "Projekte",
@@ -27,25 +27,13 @@ export const de = {
     tagline: "Full-Stack · Frontend-Spezialist · KI-Softwareentwickler",
     name: "Bilal Haider",
     role: "Softwareentwickler",
-    location: "Berlin, Deutschland",
+    location: "Deutschland · Europa",
     availability: "Offen für Vollzeitstellen in Deutschland & der EU",
     years: "≈ 3 Jahre Erfahrung",
-    highlights: [
-      "TypeScript · React · Next.js · Node.js",
-      "LLM · RAG · AI assistant · Prompt engineering · AI development",
-      "API · REST APIs · GraphQL"
-    ],
     paragraphs: [
-      "Ich bin Softwareentwickler mit rund 3 Jahren Erfahrung in der Entwicklung von Webprodukten — Frontend und Backend.",
-      "Ich setze komplexe Produktanforderungen in klare Oberflächen und skalierbare Dienste um. Mein Stack umfasst React, Next.js, TypeScript, Node.js, PostgreSQL, MongoDB, REST APIs, GraphQL, Docker, CI/CD und KI-gestützte Anwendungen.",
-      "Ich studiere M.Sc. Web Engineering an der Technischen Universität Chemnitz mit Fokus auf moderne Webarchitektur, Software Services, Datenmanagement und KI-gestützte Entwicklung.",
+      "Ich spezialisiere mich auf das Entwerfen und Entwickeln moderner, skalierbarer Softwareanwendungen, die geschäftliche Herausforderungen lösen, Workflows vereinfachen und aussagekräftige Nutzererlebnisse liefern.",
+      "Meine Schwerpunkte sind KI-gestützte Softwareentwicklung, intelligente Automatisierung, Full-Stack-Engineering und Frontend-Entwicklung — ich setze Geschäftsanforderungen in zuverlässige, nutzerzentrierte digitale Lösungen um.",
     ],
-    actions: {
-      writing: "Artikel lesen",
-      projects: "Projekte",
-      email: "E-Mail",
-      course: "Kurse",
-    },
   },
   sections: {
     experience: "erfahrung",
@@ -63,14 +51,10 @@ export const de = {
       role: "Wissenschaftliche Hilfskraft / Working Student — Software Engineer",
       org: "Technische Universität München (TUM)",
       location: "München, Deutschland · Geothermal Energy Planning Tool",
-      description:
-        "Working Student an einem Python/PySide6-Desktop-Forschungstool für die Planung geothermischer Energie. Fokus: Refactoring der Forschungs-Codebase in wartbare OOP/SOLID-Module und eine nutzbare Desktop-UI (responsives Layout, DPI-Skalierung).",
       bullets: [
-        "Bestehende Python/PySide6-Forschungsanwendung mit OOP- und SOLID-Prinzipien refaktorisiert und modularisiert.",
-        "Architektur analysiert und Komponenten neu organisiert, um Verantwortlichkeiten klarer zu trennen und die Wartbarkeit zu erhöhen.",
-        "Geothermie-Planungslogik von der UI getrennt, damit Forschungsfunktionen (Planungsabläufe, Eingaben, Ergebnisse) erweiterbar bleiben.",
-        "Desktop-Oberfläche mit responsive Layout und DPI-Skalierung verbessert — lesbar auf gemischten Monitoren und High-DPI-Displays.",
-        "In Git-basierten Workflows (Branches, Reviews, iterative Lieferung) an der Weiterentwicklung der Forschungssoftware mitgearbeitet.",
+        "Python/PySide6-Forschungs-App in OOP/SOLID-Module über 2 Schichten (Geothermie-Planungslogik vs. Desktop-UI) modularisiert — neue Workflows ohne Neuschreiben der Shell.",
+        "Nutzbare Desktop-UI mit responsive Layout und DPI-Skalierung geliefert, lesbar auf gemischten Monitoren und High-DPI-Displays.",
+        "Über Git-Branches, Code-Reviews und iterative Releases an der laufenden Forschungs-Codebase mitgearbeitet.",
       ],
       link: "TUM",
     },
@@ -78,13 +62,10 @@ export const de = {
       role: "Software Engineer",
       org: "Wiseman Innovation",
       location: "USA · Remote",
-      description:
-        "Arbeit an OpenNMS, einer Netzwerk-Monitoring-Plattform: skalierbares Frontend und datenintensive Dashboards.",
       bullets: [
-        "GraphQL-API-Latenz um 40 % gesenkt durch wiederverwendbare Query-Muster, Caching und orchestrierte Requests in den OpenNMS-Dashboards.",
-        "Wiederverwendbare React- und Material-UI-Komponenten mit Charts gebaut; komplexe Telemetrie in Analytics übersetzt — Beitrag zu 15 % höherer Nutzerbindung.",
-        "20+ Pull Requests reviewed, TypeScript-Praktiken standardisiert, UI-Architektur dokumentiert und Frontend-Regressionen reduziert.",
-        "Skalierbares Frontend in einem agilen Team mit 25+ Engineers geliefert.",
+        "GraphQL-API-Latenz um 40 % gesenkt durch wiederverwendbare Query-Muster, Caching und Request-Orchestrierung in den OpenNMS-Dashboards.",
+        "Wiederverwendbare React- und Material-UI-Komponenten mit interaktiven Charts gebaut; Telemetrie in Analytics übersetzt — Beitrag zu 15 % höherer Nutzerbindung.",
+        "20+ Pull Requests reviewed, TypeScript-Praktiken standardisiert und UI-Architektur dokumentiert — in einem agilen Team mit 25+ Engineers.",
       ],
       link: "OpenNMS",
     },
@@ -92,15 +73,10 @@ export const de = {
       role: "Software Engineer",
       org: "CloudPacer",
       location: "Lahore, Pakistan",
-      description:
-        "End-to-End-MERN-Features für kundennahe Anwendungen: React, Node.js, MongoDB, APIs, Dashboards und Zahlungsabläufe.",
       bullets: [
-        "Skalierbare React-Oberflächen, Node.js-Services und MongoDB-Modelle für kundennahe Anwendungen geliefert.",
-        "Interaktive Dashboards und Visualisierungen für komplexe Geschäftskennzahlen gebaut.",
-        "RESTful APIs mit Validierung, Fehlerbehandlung und Serialisierung entworfen und integriert.",
-        "Wiederkehrende Backend-Workflows mit Cron-Jobs automatisiert.",
-        "Sichere Stripe-Integration für Checkout und Transaktionen umgesetzt.",
-        "MongoDB-Performance durch Schema, Indizes und Query-Optimierung verbessert.",
+        "End-to-End-MERN-Features über 3 Schichten (React-UI, Node.js-Services, MongoDB-Modelle) für kundennahe Anwendungen geliefert.",
+        "REST-APIs mit Validierung, Fehlerbehandlung und Serialisierung entworfen sowie interaktive Dashboards für Kennzahlen gebaut.",
+        "Stripe-Checkout für Zahlungen umgesetzt, wiederkehrende Backend-Jobs mit Cron automatisiert und MongoDB-Performance durch Schema und Indizes verbessert.",
       ],
       link: "CloudPacer",
     },
@@ -108,12 +84,10 @@ export const de = {
       role: "Junior Software Engineer",
       org: "Bloctech Solutions",
       location: "Faisalabad, Pakistan",
-      description:
-        "Responsive React-Oberflächen aus Figma und Web3-Funktionen: NFT-Minting, Staking und Wallet-Integration.",
       bullets: [
         "Figma-Designs in responsive React-Komponenten für Desktop und Mobil umgesetzt.",
-        "Web3-Features inkl. NFT-Minting, Staking und Wallet-Integration entwickelt.",
-        "Gearbeitet mit React, Material UI, Tailwind CSS, Web3.js und Blockchain-Technologien.",
+        "3 Web3-Flows gebaut — NFT-Minting, Staking und Wallet-Integration — mit Web3.js.",
+        "UI mit React, Material UI und Tailwind CSS geliefert.",
       ],
       link: "Bloctech Solutions",
     },
@@ -281,12 +255,22 @@ export const de = {
       "React meistern: 5 Tipps für besseren Code und mehr Erfolg",
   },
   hackathon: {
+    hackatum: {
+      title: "PeerQuest — HackaTUM 2026",
+      org: "Technische Universität München (TUM) · Reply AI on Campus Challenge",
+      location: "München, Deutschland · 2.700 Bewerbungen · 850 Teilnehmende",
+      bullets: [
+        "Ausgewählt unter 850 Teilnehmenden aus 2.700 Bewerbungen bei HackaTUM 2026 (TUM).",
+        "PeerQuest im Team gebaut: eine KI-Lernplattform, die Vorlesungsmaterial in Quizzes, Learning Missions und personalisiertes KI-Tutoring verwandelt.",
+        "Praktische Erfahrung in KI-Entwicklung, Teamarbeit, Problemlösung, Rapid Prototyping und nutzerzentrierten Lösungen unter einem 4-Tage-Zeitdruck.",
+      ],
+      link: "GitHub",
+      devpost: "Devpost",
+    },
     tum: {
       title: "Fenners-LBEnergy — 2. Platz, TUM × LB.systems GmbH Hackathon",
       org: "Technische Universität München",
       location: "München, Deutschland",
-      description:
-        "Physik-informiertes Thermomodell, das bestimmt, wann Wärmepumpen mit dem Vorheizen starten sollen. Ein Grey-Box-RC-Modell wird pro Gebäude aus eigener Telemetrie kalibriert — von Zelten bis Hörsälen.",
       bullets: [
         "APIs integriert, um Dashboard und Thermomodell zu verbinden.",
         "Dashboard und interaktive Charts für Gebäudedaten und Modellergebnisse gebaut.",
@@ -297,6 +281,7 @@ export const de = {
         "Mit einem internationalen Team zusammengearbeitet — 2. Platz.",
       ],
       link: "Projekt ansehen",
+      devpost: "Devpost",
     },
   },
   openSource: {
@@ -304,8 +289,6 @@ export const de = {
       title: "VoiceyBill",
       project: "Open Source",
       type: "Beitrag",
-      description:
-        "Beiträge zu VoiceyBill in Web- und Server-Repos: UI-Fixes, Report-Workflows, API-Endpunkte, Schema, Ladezustände und Tooling.",
       link: "Alle PRs",
       contributions: {
         "pr-170":

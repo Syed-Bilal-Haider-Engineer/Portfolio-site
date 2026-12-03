@@ -3,9 +3,14 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { navItems } from "@/data/shared";
+import { navItems, profileMeta } from "@/data/shared";
 import { useI18n } from "@/lib/i18n";
 import LanguageToggle from "./LanguageToggle";
+
+const headerSocialIds = ["github", "linkedin"] as const;
+
+const socialLinkClass =
+  "shrink-0 font-mono text-[12px] text-muted transition-colors hover:text-ink dark:text-muted-2 dark:hover:text-paper";
 
 function sectionIdFromHref(href: string) {
   const hash = href.split("#")[1];
@@ -98,10 +103,38 @@ export default function Header() {
               {t.nav[item.id]}
             </Link>
           ))}
+          {headerSocialIds.map((id) => {
+            const social = profileMeta.socials.find((item) => item.id === id)!;
+            return (
+              <a
+                key={id}
+                href={social.href}
+                target="_blank"
+                rel="noreferrer"
+                className={socialLinkClass}
+              >
+                {t.socials[id]} ↗
+              </a>
+            );
+          })}
           <LanguageToggle />
         </nav>
 
         <div className="flex items-center gap-2 lg:hidden">
+          {headerSocialIds.map((id) => {
+            const social = profileMeta.socials.find((item) => item.id === id)!;
+            return (
+              <a
+                key={id}
+                href={social.href}
+                target="_blank"
+                rel="noreferrer"
+                className={socialLinkClass}
+              >
+                {t.socials[id]} ↗
+              </a>
+            );
+          })}
           <LanguageToggle />
           <button
             type="button"

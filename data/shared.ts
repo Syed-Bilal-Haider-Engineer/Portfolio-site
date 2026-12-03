@@ -231,6 +231,14 @@ export const courseCardsMeta = [
 
 export const hackathonMeta = [
   {
+    id: "hackatum",
+    logo: "/tum-logo.ico",
+    period: "27–30 Nov 2026",
+    orgHref: "https://hack.tum.de/",
+    projectHref: "https://github.com/Mamous-03/peerquest-ai-on-campus",
+    devpostHref: "https://devpost.com/software/flippeer",
+  },
+  {
     id: "tum",
     logo: "/tum-logo.ico",
     period: "06/2026",

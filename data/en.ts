@@ -2,7 +2,7 @@ export const en = {
   meta: {
     title: "Bilal Haider — Software Engineer",
     description:
-      "Software Engineer with nearly 3 years of experience. Based in Chemnitz, Germany. Open to roles in Germany and the EU.",
+      "Software Engineer with nearly 3 years of experience. Based in Germany and Europe. Open to roles in Germany and the EU.",
   },
   nav: {
     projects: "Projects",
@@ -27,25 +27,13 @@ export const en = {
     tagline: "full-stack · frontend specialist · AI software engineer",
     name: "Bilal Haider",
     role: "Software Engineer",
-    location: "Berlin, Germany",
+    location: "Germany · Europe",
     availability: "Open to full-time roles in Germany & the EU",
     years: "≈ 3 years experience",
-    highlights: [
-      "TypeScript · React · Next.js · Node.js",
-      "LLM · RAG · AI assistant · Prompt engineering · AI development",
-      "API · REST APIs · GraphQL",
-    ],
     paragraphs: [
-      "I’m a Software Engineer with nearly 3 years of experience building web products across frontend and backend engineering.",
-      "I tackle frontend and backend challenges rooted in real user needs, helping people understand information, make confident decisions, and work without friction. I excel at taking complex, messy product logic and translating it into clear and reliable interfaces.",
-      "I’m pursuing an M.Sc. in Web Engineering at Technische Universität Chemnitz, focusing on modern web architecture, software services, data management, and AI-assisted development.",
+      "I specialize in designing and developing modern, scalable software applications that solve business challenges, streamline workflows, and deliver meaningful user experiences.",
+      "My expertise includes AI-powered software development, intelligent automation, full-stack engineering, and frontend development, transforming business requirements into reliable, user-focused digital solutions.",
     ],
-    actions: {
-      writing: "Read articles",
-      projects: "Projects",
-      email: "Email",
-      course: "courses",
-    },
   },
   sections: {
     experience: "experience",
@@ -63,14 +51,10 @@ export const en = {
       role: "Research Assistant / Working Student — Software Engineer",
       org: "Technical University of Munich (TUM)",
       location: "Munich, Germany · Geothermal Energy Planning Tool",
-      description:
-        "Working student on a Python/PySide6 desktop research tool for geothermal energy planning. Focus: refactoring a research codebase into maintainable, OOP/SOLID modules and a usable desktop UI (responsive layout, DPI scaling).",
       bullets: [
-        "Refactored and modularized an existing Python/PySide6 research application using OOP and SOLID principles.",
-        "Analyzed the application architecture and reorganized components to improve separation of responsibilities and long-term maintainability.",
-        "Separated geothermal planning logic from UI layers so research features (planning workflows, inputs, results) can be extended without rewriting the desktop shell.",
-        "Improved the desktop interface with responsive layout and DPI scaling so the tool stays readable on mixed monitors and high-resolution displays.",
-        "Collaborated through Git-based workflows (branching, reviews, iterative delivery) on the ongoing evolution of a research-oriented software system.",
+        "Modularized the Python/PySide6 research app into OOP/SOLID modules across 2 layers (geothermal planning logic vs desktop UI), so new workflows can ship without rewriting the shell.",
+        "Shipped a usable desktop UI with responsive layout and DPI scaling so the tool stays readable on mixed monitors and high-resolution displays.",
+        "Delivered through Git branching, code reviews, and iterative releases on the live research codebase.",
       ],
       link: "TUM",
     },
@@ -78,13 +62,10 @@ export const en = {
       role: "Software Engineer",
       org: "Wiseman Innovation",
       location: "United States · Remote",
-      description:
-        "Worked on OpenNMS, a network monitoring platform, building scalable frontend functionality and improving data-heavy monitoring dashboards.",
       bullets: [
-        "Reduced GraphQL API latency by 40% through reusable query patterns, intelligent caching, and optimized request orchestration across OpenNMS monitoring dashboards.",
-        "Built reusable React and Material UI components with interactive charts, transforming complex network telemetry into analytics that contributed to a 15% increase in user retention.",
-        "Reviewed 20+ pull requests, standardized TypeScript best practices, documented reusable UI architecture, and helped minimize frontend regression defects.",
-        "Delivered scalable frontend functionality as part of a cross-functional Agile team of 25+ engineers.",
+        "Reduced GraphQL API latency by 40% with reusable query patterns, caching, and request orchestration across OpenNMS monitoring dashboards.",
+        "Built reusable React and Material UI components with interactive charts, turning network telemetry into analytics that contributed to a 15% increase in user retention.",
+        "Reviewed 20+ pull requests, standardized TypeScript practices, and documented reusable UI architecture in a cross-functional Agile team of 25+ engineers.",
       ],
       link: "OpenNMS",
     },
@@ -92,15 +73,10 @@ export const en = {
       role: "Software Engineer",
       org: "CloudPacer",
       location: "Lahore, Pakistan",
-      description:
-        "Built end-to-end MERN features for customer-facing applications, working across React interfaces, Node.js services, MongoDB data models, APIs, dashboards, and payment workflows.",
       bullets: [
-        "Delivered scalable React interfaces, Node.js services, and MongoDB data models for customer-facing applications.",
-        "Built interactive dashboards and reusable visualization components that simplified complex business metrics.",
-        "Designed and integrated RESTful APIs with standardized validation, error handling, and serialization.",
-        "Automated recurring backend workflows with cron jobs, reducing manual operational processes.",
-        "Implemented secure Stripe payment integration for checkout and transaction processing.",
-        "Improved MongoDB performance through schema design, indexing, and query optimization.",
+        "Shipped end-to-end MERN features across 3 layers (React UI, Node.js services, MongoDB models) for customer-facing applications.",
+        "Designed REST APIs with validation, error handling, and serialization, plus interactive dashboards for business metrics.",
+        "Implemented Stripe checkout for payments, automated recurring backend jobs with cron, and improved MongoDB performance with schema design and indexing.",
       ],
       link: "CloudPacer",
     },
@@ -108,12 +84,10 @@ export const en = {
       role: "Junior Software Engineer",
       org: "Bloctech Solutions",
       location: "Faisalabad, Pakistan",
-      description:
-        "Built responsive React interfaces from Figma designs and developed Web3 functionality including NFT minting, staking, and wallet integration.",
       bullets: [
-        "Converted Figma designs into responsive React components for desktop and mobile.",
-        "Developed Web3 features including NFT minting, staking, and wallet integration.",
-        "Worked with React, Material UI, Tailwind CSS, Web3.js, and blockchain technologies.",
+        "Converted Figma designs into responsive React components covering desktop and mobile layouts.",
+        "Built 3 Web3 flows — NFT minting, staking, and wallet integration — with Web3.js.",
+        "Shipped the UI with React, Material UI, and Tailwind CSS.",
       ],
       link: "Bloctech Solutions",
     },
@@ -281,12 +255,22 @@ export const en = {
       "Mastering React: Top 5 Tips and Tricks for Success and Code Improvement",
   },
   hackathon: {
+    hackatum: {
+      title: "PeerQuest — HackaTUM 2026",
+      org: "Technical University of Munich (TUM) · Reply AI on Campus Challenge",
+      location: "Munich, Germany · 2,700 applications · 850 participants",
+      bullets: [
+        "Selected among 850 participants from 2,700 applications at HackaTUM 2026 (TUM).",
+        "Built PeerQuest with a team: an AI learning platform that turns lecture materials into quizzes, learning missions, and personalized AI tutoring.",
+        "Gained practical experience in AI application development, teamwork, problem-solving, rapid prototyping, and building user-focused solutions under a 4-day time constraint.",
+      ],
+      link: "GitHub",
+      devpost: "Devpost",
+    },
     tum: {
       title: "Fenners-LBEnergy — 2nd place, TUM × LB.systems GmbH Hackathon",
       org: "Technische Universität München",
       location: "Munich, Germany",
-      description:
-        "Built a physics-informed thermal model that determines when heat pumps should start preheating. A grey-box RC model is calibrated per building from its own telemetry, from canvas tents to concrete lecture halls.",
       bullets: [
         "Integrated APIs to connect the dashboard with the thermal model.",
         "Built dashboard functionality and interactive charts for building data and model results.",
@@ -297,6 +281,7 @@ export const en = {
         "Collaborated with an international team and achieved 2nd place.",
       ],
       link: "View project",
+      devpost: "Devpost",
     },
   },
   openSource: {
@@ -304,8 +289,6 @@ export const en = {
       title: "VoiceyBill",
       project: "Open source",
       type: "Contribution",
-      description:
-        "Contributed to VoiceyBill across web and server repositories: UI fixes, report workflows, API endpoints, schema improvements, loading states, and developer tooling.",
       link: "View all PRs",
       contributions: {
         "pr-170":

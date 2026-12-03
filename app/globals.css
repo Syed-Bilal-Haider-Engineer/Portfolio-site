@@ -34,6 +34,32 @@ textarea:focus-visible {
   border-radius: 4px;
 }
 
+.entry-card {
+  border-radius: 12px;
+  border: 1px solid #e7e5e4;
+  padding: 18px 16px;
+  transition:
+    background-color 180ms ease,
+    border-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.entry-card:hover {
+  background-color: #fdf2f4;
+  border-color: #f0d4d8;
+  box-shadow: 0 1px 0 rgba(15, 15, 14, 0.04);
+}
+
+html.dark .entry-card {
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+html.dark .entry-card:hover {
+  background-color: rgba(251, 113, 133, 0.08);
+  border-color: rgba(251, 113, 133, 0.22);
+  box-shadow: none;
+}
+
 @media (prefers-reduced-motion: reduce) {
   * {
     animation-duration: 0.001ms !important;
