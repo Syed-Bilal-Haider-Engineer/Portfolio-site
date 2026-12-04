@@ -157,42 +157,244 @@ export const experienceMeta = [
 
 export const projectMeta = [
   {
-    id: "planspiel",
-    tags: [
-      "Next.js",
-      "TypeScript",
-      "Tailwind CSS",
-      "Node.js",
-      "MongoDB",
-      "React Flow",
-      "Gemini AI",
-    ],
-    href: "#",
+    id: "api-engineering-skills",
+    title: "API Engineering Skills",
+    description:
+      "Reusable AI-agent skills for designing, building, testing, and maintaining production-ready HTTP APIs.",
+    categories: ["ai"] as const,
+    started: "Dec 2026",
+    tags: ["AI agents", "API design", "Testing", "Documentation"],
+    href: "https://github.com/Syed-Bilal-Haider-Engineer/api-engineering-skills",
   },
   {
-    id: "databenken",
-    tags: ["Next.js", "React", "PostGIS", "Node.js", "JWT"],
-    href: "#",
+    id: "planspiel",
+    title: "PlanSpiel",
+    description:
+      "University project for creating, editing, generating, and saving Web Architecture Model diagrams in an interactive workspace.",
+    categories: ["ai", "fullstack"] as const,
+    started: "2026",
+    tags: ["Next.js", "TypeScript", "React Flow", "MongoDB", "Gemini AI"],
+    href: null,
+  },
+  {
+    id: "geojson",
+    title: "GeoJSON Full Stack App",
+    description:
+      "Full-stack cultural-sites explorer with 150+ locations, Mapbox filters, favorites, PostGIS, and offline-first PWA support.",
+    categories: ["fullstack"] as const,
+    started: "May 2025",
+    tags: ["Next.js", "Mapbox", "PostGIS", "Express", "Prisma"],
+    href: "https://github.com/Syed-Bilal-Haider-Engineer/GeoJSON-Web-Application",
   },
   {
     id: "fenners",
-    tags: ["React", "TypeScript", "APIs", "Charts", "Python"],
+    title: "Fenners-LBEnergy",
+    description:
+      "Physics-informed thermal model and dashboard for deciding when building heat pumps should start preheating.",
+    categories: ["ai", "fullstack"] as const,
+    started: "Jun 2026",
+    tags: ["Python", "Jupyter", "React", "APIs", "Charts"],
     href: "https://github.com/Syed-Bilal-Haider-Engineer/Fenners-LBEnergy",
   },
   {
     id: "voiceybill",
-    tags: ["React", "TypeScript", "RTK Query", "Node.js", "ESLint"],
-    href: "https://github.com/voiceyBill/voiceyBill-web/pulls?q=is%3Apr+is%3Aclosed+Bilal",
+    title: "VoiceyBill",
+    description:
+      "Open-source web and server contributions for voice transactions, AI receipt scanning, reports, API endpoints, and analytics workflows.",
+    categories: ["ai", "fullstack"] as const,
+    started: "May 2026",
+    tags: ["React", "TypeScript", "RTK Query", "Node.js", "AI scanning"],
+    href: "https://github.com/Syed-Bilal-Haider-Engineer/voiceyBill-web",
   },
   {
-    id: "monitoring",
-    tags: ["React", "Material UI", "GraphQL", "TypeScript", "Charts"],
-    href: "https://www.opennms.com/",
+    id: "ai-ecommerce",
+    title: "AI-Powered E-commerce",
+    description:
+      "Full-stack storefront with Stripe, Redis, PostgreSQL, and a Gemini/LlamaIndex shopping copilot using tools and hybrid RAG.",
+    categories: ["ai", "fullstack"] as const,
+    started: "May 2026",
+    tags: ["Next.js", "Express", "PostgreSQL", "Gemini", "LlamaIndex"],
+    href: "https://github.com/Syed-Bilal-Haider-Engineer/AI-Powered-Ecommerce",
   },
   {
-    id: "web3",
-    tags: ["React", "Web3.js", "Tailwind CSS", "Material UI"],
-    href: "https://www.linkedin.com/company/bloctech-solution",
+    id: "serverless-uploader",
+    title: "Image Gallery",
+    description:
+      "Authenticated image gallery with a React client and serverless Node.js processing and storage on AWS.",
+    categories: ["fullstack"] as const,
+    started: "Dec 2025",
+    tags: ["React", "TypeScript", "AWS Lambda", "S3", "Authentication"],
+    href: "https://github.com/Syed-Bilal-Haider-Engineer/serverless-image-uploader",
+  },
+  {
+    id: "peerquest",
+    title: "PeerQuest",
+    description:
+      "HackaTUM learning platform that turns lecture material into quizzes, missions, peer debugging, and personalized AI tutoring.",
+    categories: ["ai", "fullstack"] as const,
+    started: "Nov 2026",
+    tags: ["Python", "AWS Bedrock", "DynamoDB", "S3", "AI tutoring"],
+    href: "https://github.com/Syed-Bilal-Haider-Engineer/peerquest-ai-on-campus",
+  },
+  {
+    id: "praktix-mobile",
+    title: "Praktix Mobile UI",
+    description:
+      "A Flutter mobile assignment implementing a focused set of responsive application screens.",
+    categories: ["frontend"] as const,
+    started: "Jun 2026",
+    tags: ["Flutter", "Dart", "Mobile UI", "Responsive"],
+    href: "https://github.com/Syed-Bilal-Haider-Engineer/Assignment-Praktix-Mobile-App",
+  },
+  {
+    id: "food-app",
+    title: "Chemnitz Foodi",
+    description:
+      "Responsive food-ordering interface with dynamic product listings, cart management, and checkout interactions.",
+    categories: ["frontend"] as const,
+    started: "Aug 2025",
+    tags: ["TypeScript", "Responsive UI", "Shopping cart", "Checkout"],
+    href: "https://github.com/Syed-Bilal-Haider-Engineer/Food-App",
+  },
+  {
+    id: "expression-calculator",
+    title: "Expression Calculator",
+    description:
+      "Inline React calculator that evaluates arithmetic expressions and keeps a reusable calculation history.",
+    categories: ["frontend"] as const,
+    started: "Jun 2025",
+    tags: ["React", "TypeScript", "Calculator", "State"],
+    href: "https://github.com/Syed-Bilal-Haider-Engineer/Expression-Calculator",
+  },
+  {
+    id: "ag-grid",
+    title: "Generic AG Grid App",
+    description:
+      "Reusable React data grid for arbitrary column structures with server-side search, filtering, row details, and actions.",
+    categories: ["fullstack"] as const,
+    started: "Jan 2025",
+    tags: ["React", "AG Grid", "Material UI", "Express", "TypeScript"],
+    href: "https://github.com/Syed-Bilal-Haider-Engineer/Assignment-WerkStudent-AG-grid-fullstack-app",
+  },
+  {
+    id: "expense-tracker",
+    title: "Learning Expense Tracker",
+    description:
+      "Expense-tracking mini app with Vue 3, toast feedback, and Cypress coverage for the complete user flow.",
+    categories: ["frontend"] as const,
+    started: "Oct 2024",
+    tags: ["Vue 3", "Cypress", "JavaScript", "Testing"],
+    href: "https://github.com/Syed-Bilal-Haider-Engineer/Expense-Tracker",
+  },
+  {
+    id: "zustand-cart",
+    title: "Zustand Shopping Cart",
+    description:
+      "Small React shopping-cart implementation focused on predictable client state with Zustand.",
+    categories: ["frontend"] as const,
+    started: "Aug 2024",
+    tags: ["React", "Zustand", "JavaScript", "State management"],
+    href: "https://github.com/Syed-Bilal-Haider-Engineer/Shopping-Cart",
+  },
+  {
+    id: "graphql-apollo",
+    title: "GraphQL Apollo Full Stack",
+    description:
+      "React and Apollo examples with GraphQL schemas, resolvers, and a server that proxies JSONPlaceholder data.",
+    categories: ["fullstack"] as const,
+    started: "Jan 2024",
+    tags: ["React", "GraphQL", "Apollo", "Express", "Node.js"],
+    href: "https://github.com/Syed-Bilal-Haider-Engineer/graphql-apollo-fullstack",
+  },
+  {
+    id: "oauth-recaptcha",
+    title: "OAuth2 + reCAPTCHA Example",
+    description:
+      "TypeScript example integrating Google OAuth2 authentication and reCAPTCHA verification.",
+    categories: ["fullstack"] as const,
+    started: "Apr 2023",
+    tags: ["TypeScript", "Google OAuth2", "reCAPTCHA", "Authentication"],
+    href: "https://github.com/Syed-Bilal-Haider-Engineer/Google-reCAPTCHA-And-Google-Oauth2-Example",
+  },
+  {
+    id: "youtube-clone",
+    title: "YouTube API Clone",
+    description:
+      "React interface that fetches videos from the YouTube Data API with Axios and renders reusable video components.",
+    categories: ["frontend"] as const,
+    started: "Apr 2023",
+    tags: ["React", "YouTube API", "Axios", "JavaScript"],
+    href: "https://github.com/Syed-Bilal-Haider-Engineer/Bilal-Youtube-Clone",
+  },
+  {
+    id: "nft-marketplace",
+    title: "NFT Marketplace",
+    description:
+      "Web3 marketplace work spanning the user interface, authentication, authorization, and NFT data persistence.",
+    categories: ["fullstack"] as const,
+    started: "Feb 2023",
+    tags: ["React", "Web3.js", "Node.js", "Authentication", "NFT"],
+    href: "https://github.com/Syed-Bilal-Haider-Engineer/NFT-Marketplace",
+  },
+  {
+    id: "metacube",
+    title: "MetaCube",
+    description:
+      "MERN and Web3 application combining Mapbox, canvas features, authentication, Stripe, and wallet connectivity.",
+    categories: ["fullstack"] as const,
+    started: "Feb 2023",
+    tags: ["MERN", "Web3.js", "Mapbox", "Stripe", "Wallet"],
+    href: "https://github.com/Syed-Bilal-Haider-Engineer/MetaCube",
+  },
+  {
+    id: "react-query-booking",
+    title: "React Query Booking App",
+    description:
+      "Hotel-booking project using React Query, Material UI, a Node.js backend, and Stripe payments.",
+    categories: ["fullstack"] as const,
+    started: "Feb 2023",
+    tags: ["React Query", "Node.js", "Material UI", "Stripe"],
+    href: "https://github.com/Syed-Bilal-Haider-Engineer/ReactQuery-MiniBook-App",
+  },
+  {
+    id: "techna-presale",
+    title: "Techna Web3 Presale",
+    description:
+      "Archived Web3 presale interface built with React and Web3.js for a token-sale workflow.",
+    categories: ["frontend"] as const,
+    started: "Feb 2023",
+    tags: ["React", "Web3.js", "JavaScript", "Presale", "Archived"],
+    href: "https://github.com/Syed-Bilal-Haider-Engineer/Techna-web3.O-Presale",
+  },
+  {
+    id: "php-news-cms",
+    title: "News Blog in PHP",
+    description:
+      "Responsive news platform with separate user/admin panels, category search, relational data, and complete admin CRUD.",
+    categories: ["fullstack"] as const,
+    started: "Feb 2023",
+    tags: ["PHP", "MySQL", "JavaScript", "CMS", "CRUD"],
+    href: "https://github.com/Syed-Bilal-Haider-Engineer/CMS-News-Blog-PHP",
+  },
+  {
+    id: "voice-hrms",
+    title: "HR Management System",
+    description:
+      "Final-year human-resource management system with a React frontend, PHP APIs, and a MySQL database.",
+    categories: ["fullstack"] as const,
+    started: "Jul 2022",
+    tags: ["React", "PHP", "MySQL", "REST API", "HRMS"],
+    href: "https://github.com/Syed-Bilal-Haider-Engineer/FYP-Voice-Assisted-HRMS",
+  },
+  {
+    id: "github-profile-finder",
+    title: "GitHub Profile Finder",
+    description:
+      "Small React app that searches the GitHub API and presents public profile data.",
+    categories: ["frontend"] as const,
+    started: "Feb 2022",
+    tags: ["React", "GitHub API", "JavaScript", "API integration"],
+    href: "https://github.com/Syed-Bilal-Haider-Engineer/GithubProfileFinder",
   },
 ] as const;
 

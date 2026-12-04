@@ -46,6 +46,15 @@ export const en = {
     writing: "articles",
     contact: "contact",
   },
+  projectFilters: {
+    label: "Filter public projects",
+    all: "All",
+    frontend: "Frontend only",
+    fullstack: "Full stack",
+    ai: "AI-powered",
+    started: "Started",
+    private: "Private project",
+  },
   experience: {
     tum: {
       role: "Research Assistant / Working Student — Software Engineer",

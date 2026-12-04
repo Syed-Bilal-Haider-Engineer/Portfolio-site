@@ -46,6 +46,15 @@ export const de = {
     writing: "artikel",
     contact: "kontakt",
   },
+  projectFilters: {
+    label: "Öffentliche Projekte filtern",
+    all: "Alle",
+    frontend: "Nur Frontend",
+    fullstack: "Full Stack",
+    ai: "KI-gestützt",
+    started: "Gestartet",
+    private: "Privates Projekt",
+  },
   experience: {
     tum: {
       role: "Wissenschaftliche Hilfskraft / Working Student — Software Engineer",
