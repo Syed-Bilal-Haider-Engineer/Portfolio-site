@@ -50,6 +50,14 @@ textarea:focus-visible {
   box-shadow: 0 1px 0 rgba(15, 15, 14, 0.04);
 }
 
+.entry-card.project-card {
+  padding: 0;
+}
+
+.project-card-body {
+  padding: 18px 16px;
+}
+
 html.dark .entry-card {
   border-color: rgba(255, 255, 255, 0.1);
 }

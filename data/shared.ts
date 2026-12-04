@@ -168,23 +168,26 @@ export const projectMeta = [
   },
   {
     id: "planspiel",
-    title: "PlanSpiel",
+    title: "WAM Editor",
     description:
-      "University project for creating, editing, generating, and saving Web Architecture Model diagrams in an interactive workspace.",
+      "Developed at TU Chemnitz: an interactive editor for creating, generating, and saving Web Architecture Model diagrams.",
     categories: ["ai", "fullstack"] as const,
     started: "2026",
     tags: ["Next.js", "TypeScript", "React Flow", "MongoDB", "Gemini AI"],
-    href: null,
+    href: "https://www.wam-studio.de/editor",
+    linkLabel: "Live editor",
+    image: "/projects/wam-editor.svg",
   },
   {
     id: "geojson",
     title: "GeoJSON Full Stack App",
     description:
-      "Full-stack cultural-sites explorer with 150+ locations, Mapbox filters, favorites, PostGIS, and offline-first PWA support.",
+      "Developed at TU Chemnitz for Databanken: a full-stack explorer with 150+ locations, Mapbox, PostGIS, and offline PWA support.",
     categories: ["fullstack"] as const,
     started: "May 2025",
     tags: ["Next.js", "Mapbox", "PostGIS", "Express", "Prisma"],
     href: "https://github.com/Syed-Bilal-Haider-Engineer/GeoJSON-Web-Application",
+    image: "/projects/geojson.png",
   },
   {
     id: "fenners",
@@ -195,6 +198,7 @@ export const projectMeta = [
     started: "Jun 2026",
     tags: ["Python", "Jupyter", "React", "APIs", "Charts"],
     href: "https://github.com/Syed-Bilal-Haider-Engineer/Fenners-LBEnergy",
+    image: "/projects/fenners.png",
   },
   {
     id: "voiceybill",
@@ -204,7 +208,9 @@ export const projectMeta = [
     categories: ["ai", "fullstack"] as const,
     started: "May 2026",
     tags: ["React", "TypeScript", "RTK Query", "Node.js", "AI scanning"],
-    href: "https://github.com/Syed-Bilal-Haider-Engineer/voiceyBill-web",
+    href: "https://www.voiceybill.com/",
+    linkLabel: "Live site",
+    image: "/projects/voiceybill.png",
   },
   {
     id: "ai-ecommerce",
@@ -215,16 +221,18 @@ export const projectMeta = [
     started: "May 2026",
     tags: ["Next.js", "Express", "PostgreSQL", "Gemini", "LlamaIndex"],
     href: "https://github.com/Syed-Bilal-Haider-Engineer/AI-Powered-Ecommerce",
+    image: "/projects/ai-ecommerce.png",
   },
   {
     id: "serverless-uploader",
     title: "Image Gallery",
     description:
-      "Authenticated image gallery with a React client and serverless Node.js processing and storage on AWS.",
+      "Authenticated photo gallery focused on secure S3 bucket storage with serverless Node.js processing on AWS.",
     categories: ["fullstack"] as const,
     started: "Dec 2025",
     tags: ["React", "TypeScript", "AWS Lambda", "S3", "Authentication"],
     href: "https://github.com/Syed-Bilal-Haider-Engineer/serverless-image-uploader",
+    image: "/projects/image-gallery.png",
   },
   {
     id: "peerquest",
@@ -235,6 +243,7 @@ export const projectMeta = [
     started: "Nov 2026",
     tags: ["Python", "AWS Bedrock", "DynamoDB", "S3", "AI tutoring"],
     href: "https://github.com/Syed-Bilal-Haider-Engineer/peerquest-ai-on-campus",
+    image: "/projects/peerquest.png",
   },
   {
     id: "praktix-mobile",
@@ -255,6 +264,7 @@ export const projectMeta = [
     started: "Aug 2025",
     tags: ["TypeScript", "Responsive UI", "Shopping cart", "Checkout"],
     href: "https://github.com/Syed-Bilal-Haider-Engineer/Food-App",
+    image: "/projects/food-app.png",
   },
   {
     id: "expression-calculator",
@@ -265,6 +275,7 @@ export const projectMeta = [
     started: "Jun 2025",
     tags: ["React", "TypeScript", "Calculator", "State"],
     href: "https://github.com/Syed-Bilal-Haider-Engineer/Expression-Calculator",
+    image: "/projects/expression-calculator.png",
   },
   {
     id: "ag-grid",
@@ -290,11 +301,12 @@ export const projectMeta = [
     id: "zustand-cart",
     title: "Zustand Shopping Cart",
     description:
-      "Small React shopping-cart implementation focused on predictable client state with Zustand.",
+      "Learning project for predictable React shopping-cart state management with Zustand.",
     categories: ["frontend"] as const,
     started: "Aug 2024",
     tags: ["React", "Zustand", "JavaScript", "State management"],
     href: "https://github.com/Syed-Bilal-Haider-Engineer/Shopping-Cart",
+    image: "/projects/zustand-cart.png",
   },
   {
     id: "graphql-apollo",
@@ -365,6 +377,7 @@ export const projectMeta = [
     started: "Feb 2023",
     tags: ["React", "Web3.js", "JavaScript", "Presale", "Archived"],
     href: "https://github.com/Syed-Bilal-Haider-Engineer/Techna-web3.O-Presale",
+    image: "/projects/techna-presale.png",
   },
   {
     id: "php-news-cms",

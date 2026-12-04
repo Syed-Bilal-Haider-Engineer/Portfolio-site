@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <pattern id="grid" width="160" height="120" patternUnits="userSpaceOnUse">
+      <path d="M160 0H0V120" fill="none" stroke="#343434" stroke-width="2"/>
+    </pattern>
+    <linearGradient id="brand" x1="0" x2="1">
+      <stop stop-color="#4f86dc"/>
+      <stop offset="1" stop-color="#57b5ef"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="#171717"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  <rect width="1200" height="76" fill="#242424"/>
+  <rect y="76" width="1200" height="68" fill="#1e1e1e"/>
+  <path d="M24 49c2-29 40-43 58-19 18 25-15 44-27 25-8-13 9-25 19-17" fill="none" stroke="url(#brand)" stroke-width="6" stroke-linecap="round"/>
+  <text x="100" y="49" fill="#a5a5a5" font-family="Arial, sans-serif" font-size="24" font-weight="700">WAM Studio</text>
+  <line x1="265" y1="14" x2="265" y2="62" stroke="#505050"/>
+  <text x="295" y="49" fill="#f3f3f3" font-family="Arial, sans-serif" font-size="26" font-weight="700">Untitled Diagram</text>
+  <g fill="#e5e5e5" font-family="Arial, sans-serif" font-size="22">
+    <text x="48" y="119">File</text>
+    <text x="170" y="119">Edit</text>
+    <text x="285" y="119">View</text>
+    <text x="420" y="119">Diagram</text>
+  </g>
+  <rect x="28" y="166" width="410" height="480" rx="20" fill="#292929" stroke="#505050"/>
+  <text x="58" y="218" fill="#f2f2f2" font-family="Arial, sans-serif" font-size="24" font-weight="700">Tools</text>
+  <line x1="28" y1="250" x2="438" y2="250" stroke="#404040"/>
+  <text x="58" y="296" fill="#999" font-family="Arial, sans-serif" font-size="18" font-weight="700">NODES</text>
+  <g fill="#c6c6c6" font-family="Arial, sans-serif" font-size="21">
+    <rect x="62" y="330" width="26" height="26" rx="4" fill="none" stroke="#777"/>
+    <text x="112" y="351">Application</text>
+    <ellipse cx="75" cy="405" rx="14" ry="7" fill="none" stroke="#777"/>
+    <path d="M61 405v18c0 4 28 4 28 0v-18" fill="none" stroke="#777"/>
+    <text x="112" y="418">Data Provider</text>
+    <path d="M61 495l14-22 14 22z" fill="none" stroke="#777"/>
+    <text x="112" y="493">Identity Provider</text>
+    <circle cx="75" cy="557" r="14" fill="none" stroke="#777"/>
+    <text x="112" y="564">Process Unit</text>
+  </g>
+  <rect x="1088" y="528" width="60" height="120" rx="12" fill="#292929" stroke="#555"/>
+  <text x="1106" y="570" fill="#bbb" font-family="Arial" font-size="30">+</text>
+  <text x="1109" y="623" fill="#bbb" font-family="Arial" font-size="30">−</text>
+</svg>

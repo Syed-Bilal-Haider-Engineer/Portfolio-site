@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { projectMeta } from "@/data/shared";
 import { useI18n } from "@/lib/i18n";
@@ -8,6 +9,14 @@ import { useI18n } from "@/lib/i18n";
 type ProjectFilter = "all" | "frontend" | "fullstack" | "ai";
 
 const filters: ProjectFilter[] = ["all", "frontend", "fullstack", "ai"];
+
+function getProjectImage(project: (typeof projectMeta)[number]) {
+  if ("image" in project && project.image) return project.image;
+  if (!project.href) return "";
+
+  const repository = new URL(project.href).pathname.replace(/^\/|\/$/g, "");
+  return `https://opengraph.githubassets.com/portfolio-${project.id}/${repository}`;
+}
 
 export default function Projects() {
   const { t } = useI18n();
@@ -63,13 +72,34 @@ export default function Projects() {
           {visibleProjects.map((project) => {
             const visibleTags = project.tags.slice(0, 5);
             const extra = project.tags.length - visibleTags.length;
+            const image = getProjectImage(project);
 
             return (
               <article
                 key={project.id}
-                className="entry-card flex h-full min-h-[260px] flex-col p-5"
+                className="entry-card project-card flex h-full min-h-[390px] flex-col overflow-hidden"
               >
-                <div className="mb-3 flex items-start justify-between gap-3">
+                <a
+                  href={project.href}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="group relative block aspect-[16/9] overflow-hidden border-b border-border bg-black dark:border-white/10"
+                  aria-label={`Open ${project.title}`}
+                >
+                  <Image
+                    src={image}
+                    alt={`${project.title} project preview`}
+                    fill
+                    sizes="(max-width: 640px) 100vw, 500px"
+                    className="object-cover transition-transform duration-300 group-hover:scale-[1.025]"
+                    onError={(event) => {
+                      event.currentTarget.style.display = "none";
+                    }}
+                  />
+                </a>
+
+                <div className="project-card-body flex flex-1 flex-col">
+                  <div className="mb-3 flex items-start justify-between gap-3">
                   <div className="flex flex-wrap gap-1.5">
                     {project.categories.map((category) => (
                       <span
@@ -87,7 +117,7 @@ export default function Projects() {
                       rel="noreferrer"
                       className="shrink-0 font-mono text-xs text-muted hover:text-ink dark:text-muted-2 dark:hover:text-paper"
                     >
-                      GitHub ↗
+                      {"linkLabel" in project ? project.linkLabel : "GitHub"} ↗
                     </a>
                   ) : (
                     <span className="shrink-0 font-mono text-[10px] uppercase tracking-wide text-muted-2 dark:text-muted">
@@ -96,28 +126,29 @@ export default function Projects() {
                   )}
                 </div>
 
-                <h3 className="mb-1.5 text-base font-semibold">{project.title}</h3>
-                <p className="mb-3 font-mono text-[10px] uppercase tracking-wide text-muted-2 dark:text-muted">
-                  {t.projectFilters.started} {project.started}
-                </p>
-                <p className="mb-4 line-clamp-4 text-sm leading-relaxed text-ink/80 dark:text-paper/80">
-                  {project.description}
-                </p>
+                  <h3 className="mb-1.5 text-base font-semibold">{project.title}</h3>
+                  <p className="mb-3 font-mono text-[10px] uppercase tracking-wide text-muted-2 dark:text-muted">
+                    {t.projectFilters.started} {project.started}
+                  </p>
+                  <p className="mb-4 line-clamp-4 text-sm leading-relaxed text-ink/80 dark:text-paper/80">
+                    {project.description}
+                  </p>
 
-                <div className="mt-auto flex flex-wrap gap-2">
-                  {visibleTags.map((tag) => (
-                    <span
-                      key={tag}
-                      className="rounded-md border border-border px-2 py-[3px] font-mono text-[11px] text-muted dark:border-white/15 dark:text-muted-2"
-                    >
-                      {tag}
-                    </span>
-                  ))}
-                  {extra > 0 && (
-                    <span className="rounded-md border border-border px-2 py-[3px] font-mono text-[11px] text-muted-2 dark:border-white/15">
-                      +{extra}
-                    </span>
-                  )}
+                  <div className="mt-auto flex flex-wrap gap-2">
+                    {visibleTags.map((tag) => (
+                      <span
+                        key={tag}
+                        className="rounded-md border border-border px-2 py-[3px] font-mono text-[11px] text-muted dark:border-white/15 dark:text-muted-2"
+                      >
+                        {tag}
+                      </span>
+                    ))}
+                    {extra > 0 && (
+                      <span className="rounded-md border border-border px-2 py-[3px] font-mono text-[11px] text-muted-2 dark:border-white/15">
+                        +{extra}
+                      </span>
+                    )}
+                  </div>
                 </div>
               </article>
             );
